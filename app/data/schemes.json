@@ -1,0 +1,382 @@
+{
+  "version": "2026-06",
+  "disclaimer": {
+    "en": "Amounts and rules are indicative. Always verify on the official website or at your nearest Common Service Centre (CSC).",
+    "hi": "राशि और नियम समय-समय पर बदल सकते हैं। कृपया आधिकारिक वेबसाइट या नज़दीकी जन सेवा केंद्र (CSC) पर पुष्टि करें।",
+    "te": "మొత్తాలు, నియమాలు మారవచ్చు. దయచేసి అధికారిక వెబ్‌సైట్‌లో లేదా దగ్గరి కామన్ సర్వీస్ సెంటర్ (CSC)లో నిర్ధారించుకోండి."
+  },
+  "schemes": [
+    {
+      "id": "pm-kisan",
+      "ministry": "Ministry of Agriculture & Farmers Welfare",
+      "official_url": "https://pmkisan.gov.in",
+      "helpline": "155261",
+      "name": {
+        "en": "PM-KISAN Samman Nidhi",
+        "hi": "पीएम-किसान सम्मान निधि",
+        "te": "పీఎం-కిసాన్ సమ్మాన్ నిధి"
+      },
+      "summary": {
+        "en": "Income support of ₹6,000 per year for farmer families that own farmland, paid as three instalments of ₹2,000 directly into the bank account.",
+        "hi": "खेती की ज़मीन वाले किसान परिवारों को हर साल ₹6,000 की मदद। ₹2,000 की तीन किस्तें सीधे बैंक खाते में आती हैं।",
+        "te": "వ్యవసాయ భూమి ఉన్న రైతు కుటుంబాలకు ఏడాదికి ₹6,000 సాయం. ₹2,000 చొప్పున మూడు విడతలు నేరుగా బ్యాంకు ఖాతాలో జమ అవుతాయి."
+      },
+      "benefit": {
+        "en": "₹6,000 per year (₹2,000 every four months).",
+        "hi": "हर साल ₹6,000 (हर चार महीने में ₹2,000)।",
+        "te": "ఏడాదికి ₹6,000 (ప్రతి నాలుగు నెలలకు ₹2,000)."
+      },
+      "not_eligible_note": {
+        "en": "Not for income-tax payers, government employees/pensioners, or families without land records.",
+        "hi": "इनकम टैक्स देने वाले, सरकारी कर्मचारी/पेंशनभोगी, या बिना ज़मीन के रिकॉर्ड वाले परिवार पात्र नहीं हैं।",
+        "te": "ఆదాయపు పన్ను చెల్లించేవారు, ప్రభుత్వ ఉద్యోగులు/పెన్షనర్లు, భూమి రికార్డులు లేని కుటుంబాలు అర్హులు కాదు."
+      },
+      "documents": [
+        {"en": "Aadhaar card", "hi": "आधार कार्ड", "te": "ఆధార్ కార్డు"},
+        {"en": "Land record (khatauni / pattadar passbook)", "hi": "ज़मीन का रिकॉर्ड (खतौनी / पट्टा)", "te": "భూమి రికార్డు (పట్టాదార్ పాస్‌బుక్)"},
+        {"en": "Bank passbook (Aadhaar-linked account)", "hi": "बैंक पासबुक (आधार से जुड़ा खाता)", "te": "బ్యాంకు పాస్‌బుక్ (ఆధార్ లింక్ ఉన్న ఖాతా)"},
+        {"en": "Mobile number", "hi": "मोबाइल नंबर", "te": "మొబైల్ నంబరు"}
+      ],
+      "how_to_apply": {
+        "en": "Register at pmkisan.gov.in (Farmer's Corner) or at your nearest CSC. e-KYC with Aadhaar is mandatory.",
+        "hi": "pmkisan.gov.in (किसान कॉर्नर) पर या नज़दीकी CSC पर पंजीकरण करें। आधार e-KYC ज़रूरी है।",
+        "te": "pmkisan.gov.in (ఫార్మర్స్ కార్నర్)లో లేదా దగ్గరి CSCలో నమోదు చేసుకోండి. ఆధార్ e-KYC తప్పనిసరి."
+      },
+      "keywords": ["kisan", "farmer", "kheti", "khet", "zameen", "fasal", "samman", "nidhi", "paisa", "installment", "kist", "किसान", "खेती", "ज़मीन", "जमीन", "पैसा", "किस्त", "फसल", "రైతు", "వ్యవసాయం", "భూమి", "డబ్బు", "పంట", "raithu", "rythu", "vyavasayam", "bhoomi", "panta", "dabbu"]
+    },
+    {
+      "id": "pm-jay",
+      "ministry": "Ministry of Health & Family Welfare (NHA)",
+      "official_url": "https://beneficiary.nha.gov.in",
+      "helpline": "14555",
+      "name": {
+        "en": "Ayushman Bharat PM-JAY",
+        "hi": "आयुष्मान भारत पीएम-जय",
+        "te": "ఆయుష్మాన్ భారత్ పీఎం-జయ్"
+      },
+      "summary": {
+        "en": "Free, cashless hospital treatment up to ₹5 lakh per family per year at empanelled government and private hospitals.",
+        "hi": "सूचीबद्ध सरकारी और निजी अस्पतालों में हर परिवार को साल में ₹5 लाख तक का मुफ़्त, कैशलेस इलाज।",
+        "te": "గుర్తింపు పొందిన ప్రభుత్వ, ప్రైవేటు ఆసుపత్రుల్లో కుటుంబానికి ఏడాదికి ₹5 లక్షల వరకు ఉచిత, నగదు రహిత వైద్యం."
+      },
+      "benefit": {
+        "en": "₹5,00,000 health cover per family per year; covers surgery, medicines, tests, 3 days pre- and 15 days post-hospitalisation.",
+        "hi": "हर परिवार को सालाना ₹5 लाख का स्वास्थ्य कवर; ऑपरेशन, दवाएँ, जाँच, भर्ती से पहले 3 दिन और बाद के 15 दिन शामिल।",
+        "te": "కుటుంబానికి ఏడాదికి ₹5 లక్షల ఆరోగ్య రక్షణ; ఆపరేషన్లు, మందులు, పరీక్షలు, ఆసుపత్రిలో చేరే ముందు 3 రోజులు, తర్వాత 15 రోజులు కవర్."
+      },
+      "not_eligible_note": {
+        "en": "Eligibility is list-based (SECC 2011 / state lists). Check your name with Aadhaar or ration card number on the beneficiary portal or at any empanelled hospital.",
+        "hi": "पात्रता सूची (SECC 2011 / राज्य सूची) के आधार पर है। आधार या राशन कार्ड नंबर से पोर्टल या सूचीबद्ध अस्पताल में नाम जाँचें।",
+        "te": "అర్హత జాబితా (SECC 2011 / రాష్ట్ర జాబితా) ఆధారంగా ఉంటుంది. ఆధార్ లేదా రేషన్ కార్డు నంబరుతో పోర్టల్‌లో లేదా ఆసుపత్రిలో పేరు చూసుకోండి."
+      },
+      "documents": [
+        {"en": "Aadhaar card", "hi": "आधार कार्ड", "te": "ఆధార్ కార్డు"},
+        {"en": "Ration card (family ID)", "hi": "राशन कार्ड (परिवार पहचान)", "te": "రేషన్ కార్డు (కుటుంబ గుర్తింపు)"},
+        {"en": "Mobile number", "hi": "मोबाइल नंबर", "te": "మొబైల్ నంబరు"}
+      ],
+      "how_to_apply": {
+        "en": "Check your name at beneficiary.nha.gov.in or call 14555. Get the Ayushman card made free at a CSC or empanelled hospital.",
+        "hi": "beneficiary.nha.gov.in पर नाम जाँचें या 14555 पर कॉल करें। CSC या सूचीबद्ध अस्पताल में मुफ़्त आयुष्मान कार्ड बनवाएँ।",
+        "te": "beneficiary.nha.gov.in లో పేరు చూసుకోండి లేదా 14555కి కాల్ చేయండి. CSC లేదా ఆసుపత్రిలో ఉచితంగా ఆయుష్మాన్ కార్డు తీసుకోండి."
+      },
+      "keywords": ["ayushman", "health", "hospital", "ilaj", "bimari", "operation", "card", "5 lakh", "इलाज", "अस्पताल", "बीमारी", "आयुष्मान", "स्वास्थ्य", "दवा", "ఆరోగ్యం", "ఆసుపత్రి", "వైద్యం", "జబ్బు", "మందులు", "aarogyam", "aspatri", "vaidyam", "davai", "dawai"]
+    },
+    {
+      "id": "pmay-g",
+      "ministry": "Ministry of Rural Development",
+      "official_url": "https://pmayg.nic.in",
+      "helpline": "1800-11-6446",
+      "name": {
+        "en": "PM Awas Yojana - Gramin",
+        "hi": "पीएम आवास योजना - ग्रामीण",
+        "te": "పీఎం ఆవాస్ యోజన - గ్రామీణ్"
+      },
+      "summary": {
+        "en": "Financial help of about ₹1.20 lakh (₹1.30 lakh in hilly areas) to build a pucca house for rural families living in kutcha or no houses.",
+        "hi": "कच्चे मकान या बेघर ग्रामीण परिवारों को पक्का घर बनाने के लिए लगभग ₹1.20 लाख (पहाड़ी क्षेत्रों में ₹1.30 लाख) की मदद।",
+        "te": "పూరి ఇళ్లలో ఉన్న లేదా ఇల్లు లేని గ్రామీణ కుటుంబాలకు పక్కా ఇల్లు కట్టుకోవడానికి సుమారు ₹1.20 లక్షలు (కొండ ప్రాంతాల్లో ₹1.30 లక్షలు) సాయం."
+      },
+      "benefit": {
+        "en": "₹1.20-1.30 lakh in instalments + 90-95 days of MGNREGA wages for construction + toilet support under SBM.",
+        "hi": "किस्तों में ₹1.20-1.30 लाख + निर्माण के लिए मनरेगा के 90-95 दिन की मज़दूरी + शौचालय के लिए अलग मदद।",
+        "te": "విడతలుగా ₹1.20-1.30 లక్షలు + నిర్మాణానికి 90-95 రోజుల ఉపాధి హామీ కూలి + మరుగుదొడ్డికి అదనపు సాయం."
+      },
+      "not_eligible_note": {
+        "en": "Selection is from the Awaas+ / SECC list. Families already owning a pucca house, paying income tax, or owning a motorised four-wheeler are excluded.",
+        "hi": "चयन आवास+ / SECC सूची से होता है। पक्का मकान, इनकम टैक्स, या चार पहिया वाहन वाले परिवार पात्र नहीं।",
+        "te": "ఎంపిక ఆవాస్+ / SECC జాబితా నుంచి జరుగుతుంది. పక్కా ఇల్లు, ఆదాయపు పన్ను, లేదా నాలుగు చక్రాల వాహనం ఉన్నవారు అర్హులు కాదు."
+      },
+      "documents": [
+        {"en": "Aadhaar card", "hi": "आधार कार्ड", "te": "ఆధార్ కార్డు"},
+        {"en": "Bank / post office passbook", "hi": "बैंक / डाकघर पासबुक", "te": "బ్యాంకు / పోస్టాఫీసు పాస్‌బుక్"},
+        {"en": "MGNREGA job card (if available)", "hi": "मनरेगा जॉब कार्ड (अगर है)", "te": "ఉపాధి హామీ జాబ్ కార్డు (ఉంటే)"},
+        {"en": "Consent for Aadhaar use", "hi": "आधार उपयोग की सहमति", "te": "ఆధార్ వాడకానికి అంగీకారం"}
+      ],
+      "how_to_apply": {
+        "en": "Apply through your Gram Panchayat / village secretary. Survey and selection happen via the Awaas+ list; track at pmayg.nic.in.",
+        "hi": "ग्राम पंचायत / पंचायत सचिव के माध्यम से आवेदन करें। चयन आवास+ सूची से होता है; pmayg.nic.in पर स्थिति देखें।",
+        "te": "గ్రామ పంచాయతీ / పంచాయతీ కార్యదర్శి ద్వారా దరఖాస్తు చేయండి. ఎంపిక ఆవాస్+ జాబితా ద్వారా జరుగుతుంది; pmayg.nic.in లో స్థితి చూడండి."
+      },
+      "keywords": ["awas", "awaas", "house", "ghar", "makan", "pucca", "kutcha", "housing", "घर", "मकान", "आवास", "पक्का", "कच्चा", "ఇల్లు", "గృహం", "పక్కా ఇల్లు", "illu", "gruham", "intiki", "veedu"]
+    },
+    {
+      "id": "ujjwala",
+      "ministry": "Ministry of Petroleum & Natural Gas",
+      "official_url": "https://www.pmuy.gov.in",
+      "helpline": "1800-266-6696",
+      "name": {
+        "en": "PM Ujjwala Yojana 2.0",
+        "hi": "पीएम उज्ज्वला योजना 2.0",
+        "te": "పీఎం ఉజ్వల యోజన 2.0"
+      },
+      "summary": {
+        "en": "Free LPG gas connection (no deposit) with first refill and stove free, for adult women from poor households without an LPG connection.",
+        "hi": "गरीब परिवारों की वयस्क महिलाओं को मुफ़्त गैस कनेक्शन (बिना जमा राशि), पहला सिलेंडर और चूल्हा मुफ़्त — जिनके घर में LPG नहीं है।",
+        "te": "ఎల్‌పీజీ లేని పేద కుటుంబాల మహిళలకు ఉచిత గ్యాస్ కనెక్షన్ (డిపాజిట్ లేదు), మొదటి సిలిండర్, స్టవ్ ఉచితం."
+      },
+      "benefit": {
+        "en": "Free connection + first refill + stove; ongoing subsidy of about ₹300 per cylinder (up to 12 per year).",
+        "hi": "मुफ़्त कनेक्शन + पहला रिफिल + चूल्हा; हर सिलेंडर पर लगभग ₹300 सब्सिडी (साल में 12 तक)।",
+        "te": "ఉచిత కనెక్షన్ + మొదటి రీఫిల్ + స్టవ్; ప్రతి సిలిండర్‌పై సుమారు ₹300 సబ్సిడీ (ఏడాదికి 12 వరకు)."
+      },
+      "not_eligible_note": {
+        "en": "Only for women aged 18+ from eligible poor households with no existing LPG connection in the family.",
+        "hi": "केवल 18+ उम्र की महिलाओं के लिए, जिनके परिवार में पहले से कोई LPG कनेक्शन नहीं है।",
+        "te": "18+ వయసు మహిళలకే, కుటుంబంలో ఇప్పటికే ఎల్‌పీజీ కనెక్షన్ లేకపోతేనే."
+      },
+      "documents": [
+        {"en": "Aadhaar card of the woman applicant", "hi": "आवेदक महिला का आधार कार्ड", "te": "దరఖాస్తు చేసే మహిళ ఆధార్ కార్డు"},
+        {"en": "Ration card / family composition proof", "hi": "राशन कार्ड / परिवार का प्रमाण", "te": "రేషన్ కార్డు / కుటుంబ ధృవీకరణ"},
+        {"en": "Bank account passbook", "hi": "बैंक खाता पासबुक", "te": "బ్యాంకు ఖాతా పాస్‌బుక్"}
+      ],
+      "how_to_apply": {
+        "en": "Apply online at pmuy.gov.in or directly at any LPG distributor (Indane / Bharat / HP).",
+        "hi": "pmuy.gov.in पर ऑनलाइन या किसी भी गैस एजेंसी (इंडेन / भारत / एचपी) पर आवेदन करें।",
+        "te": "pmuy.gov.in లో ఆన్‌లైన్‌గా లేదా ఏదైనా గ్యాస్ ఏజెన్సీ (ఇండేన్ / భారత్ / హెచ్‌పీ) వద్ద దరఖాస్తు చేయండి."
+      },
+      "keywords": ["ujjwala", "gas", "lpg", "cylinder", "chulha", "connection", "गैस", "सिलेंडर", "चूल्हा", "उज्ज्वला", "గ్యాస్", "సిలిండర్", "పొయ్యి", "వంట", "vanta", "poyyi", "gas connection"]
+    },
+    {
+      "id": "mgnrega",
+      "ministry": "Ministry of Rural Development",
+      "official_url": "https://nrega.nic.in",
+      "helpline": "Gram Panchayat / Rozgar Sahayak",
+      "name": {
+        "en": "MGNREGA (Job Guarantee)",
+        "hi": "मनरेगा (रोज़गार गारंटी)",
+        "te": "ఉపాధి హామీ పథకం (MGNREGA)"
+      },
+      "summary": {
+        "en": "Legal guarantee of 100 days of paid unskilled work per year for every rural household that asks for work. Wages go to the bank account.",
+        "hi": "हर ग्रामीण परिवार को साल में 100 दिन के मज़दूरी वाले काम की कानूनी गारंटी। मज़दूरी सीधे बैंक खाते में।",
+        "te": "పని అడిగిన ప్రతి గ్రామీణ కుటుంబానికి ఏడాదికి 100 రోజుల కూలి పనికి చట్టబద్ధ హామీ. కూలి నేరుగా బ్యాంకు ఖాతాలో పడుతుంది."
+      },
+      "benefit": {
+        "en": "100 days of wage employment per household per year at the state's notified wage; unemployment allowance if work is not given within 15 days.",
+        "hi": "हर परिवार को साल में 100 दिन काम, राज्य की तय मज़दूरी पर; 15 दिन में काम न मिलने पर बेरोज़गारी भत्ता।",
+        "te": "కుటుంబానికి ఏడాదికి 100 రోజుల పని, రాష్ట్ర నిర్ణీత కూలీతో; 15 రోజుల్లో పని ఇవ్వకపోతే నిరుద్యోగ భృతి."
+      },
+      "not_eligible_note": {
+        "en": "For rural households; adults must be willing to do unskilled manual work.",
+        "hi": "ग्रामीण परिवारों के लिए; वयस्कों को शारीरिक काम करने की इच्छा होनी चाहिए।",
+        "te": "గ్రామీణ కుటుంబాలకు; పెద్దలు శారీరక పనికి సిద్ధంగా ఉండాలి."
+      },
+      "documents": [
+        {"en": "Aadhaar card", "hi": "आधार कार्ड", "te": "ఆధార్ కార్డు"},
+        {"en": "Passport-size photos of adult members", "hi": "वयस्क सदस्यों की पासपोर्ट फोटो", "te": "పెద్దల పాస్‌పోర్ట్ ఫోటోలు"},
+        {"en": "Bank / post office account", "hi": "बैंक / डाकघर खाता", "te": "బ్యాంకు / పోస్టాఫీసు ఖాతా"}
+      ],
+      "how_to_apply": {
+        "en": "Apply for a Job Card at your Gram Panchayat (free, within 15 days). Then demand work in writing; keep the dated receipt.",
+        "hi": "ग्राम पंचायत में जॉब कार्ड के लिए आवेदन करें (मुफ़्त, 15 दिन में बनता है)। फिर लिखित में काम माँगें; रसीद सँभालकर रखें।",
+        "te": "గ్రామ పంచాయతీలో జాబ్ కార్డుకు దరఖాస్తు చేయండి (ఉచితం, 15 రోజుల్లో వస్తుంది). తర్వాత రాతపూర్వకంగా పని అడగండి; రసీదు ఉంచుకోండి."
+      },
+      "keywords": ["nrega", "mgnrega", "job", "work", "kaam", "majdoori", "rozgar", "100 din", "job card", "काम", "मज़दूरी", "रोज़गार", "नरेगा", "मनरेगा", "जॉब कार्ड", "పని", "కూలి", "ఉపాధి", "జాబ్ కార్డు", "upadhi", "kooli", "pani", "koolie"]
+    },
+    {
+      "id": "ssy",
+      "ministry": "Ministry of Finance (Post Office / Banks)",
+      "official_url": "https://www.indiapost.gov.in",
+      "helpline": "1800-266-6868",
+      "name": {
+        "en": "Sukanya Samriddhi Yojana",
+        "hi": "सुकन्या समृद्धि योजना",
+        "te": "సుకన్యా సమృద్ధి యోజన"
+      },
+      "summary": {
+        "en": "High-interest, tax-free savings account for a girl child below 10 years. Start with as little as ₹250 per year; matures when she turns 21.",
+        "hi": "10 साल से छोटी बेटी के लिए ऊँचे ब्याज वाला, टैक्स-फ्री बचत खाता। साल में सिर्फ़ ₹250 से शुरू; बेटी के 21 साल पर परिपक्व।",
+        "te": "10 ఏళ్లలోపు ఆడపిల్ల కోసం అధిక వడ్డీ, పన్ను లేని పొదుపు ఖాతా. ఏడాదికి ₹250 నుంచే ప్రారంభం; అమ్మాయికి 21 ఏళ్లకు మెచ్యూర్ అవుతుంది."
+      },
+      "benefit": {
+        "en": "Around 8% yearly interest (revised quarterly), fully tax-free; partial withdrawal allowed for education after age 18.",
+        "hi": "लगभग 8% सालाना ब्याज (तिमाही संशोधित), पूरी तरह टैक्स-फ्री; 18 साल के बाद पढ़ाई के लिए आंशिक निकासी।",
+        "te": "సుమారు 8% వార్షిక వడ్డీ (త్రైమాసికంగా మారుతుంది), పూర్తిగా పన్ను రహితం; 18 ఏళ్ల తర్వాత చదువుకు పాక్షిక విత్‌డ్రా."
+      },
+      "not_eligible_note": {
+        "en": "Girl must be below 10 years at account opening; maximum two accounts per family (two daughters).",
+        "hi": "खाता खोलते समय बेटी की उम्र 10 साल से कम हो; एक परिवार में अधिकतम दो खाते (दो बेटियाँ)।",
+        "te": "ఖాతా తెరిచేటప్పుడు అమ్మాయి వయసు 10 ఏళ్లలోపు ఉండాలి; కుటుంబానికి గరిష్ఠంగా రెండు ఖాతాలు."
+      },
+      "documents": [
+        {"en": "Girl's birth certificate", "hi": "बेटी का जन्म प्रमाणपत्र", "te": "అమ్మాయి జనన ధృవీకరణ పత్రం"},
+        {"en": "Parent/guardian Aadhaar and PAN (or ID proof)", "hi": "माता-पिता का आधार और पैन (या पहचान पत्र)", "te": "తల్లిదండ్రుల ఆధార్, పాన్ (లేదా గుర్తింపు పత్రం)"},
+        {"en": "Address proof", "hi": "पते का प्रमाण", "te": "చిరునామా ధృవీకరణ"}
+      ],
+      "how_to_apply": {
+        "en": "Open the account at any post office or authorised bank branch with the documents and a first deposit of ₹250.",
+        "hi": "किसी भी डाकघर या अधिकृत बैंक शाखा में दस्तावेज़ और ₹250 की पहली जमा राशि के साथ खाता खोलें।",
+        "te": "ఏదైనా పోస్టాఫీసు లేదా బ్యాంకు శాఖలో పత్రాలతో, ₹250 మొదటి జమతో ఖాతా తెరవండి."
+      },
+      "keywords": ["sukanya", "beti", "girl", "daughter", "betiyon", "savings", "bachat", "बेटी", "सुकन्या", "बचत", "लड़की", "కూతురు", "ఆడపిల్ల", "పొదుపు", "అమ్మాయి", "kuthuru", "ammayi", "podupu", "beti bachao"]
+    },
+    {
+      "id": "pmjdy",
+      "ministry": "Ministry of Finance",
+      "official_url": "https://pmjdy.gov.in",
+      "helpline": "1800-11-0001",
+      "name": {
+        "en": "PM Jan Dhan Yojana",
+        "hi": "पीएम जन धन योजना",
+        "te": "పీఎం జన్ ధన్ యోజన"
+      },
+      "summary": {
+        "en": "Zero-balance bank account for everyone, with a free RuPay debit card, ₹2 lakh accident insurance, and overdraft facility up to ₹10,000.",
+        "hi": "सबके लिए ज़ीरो-बैलेंस बैंक खाता, मुफ़्त RuPay डेबिट कार्ड, ₹2 लाख का दुर्घटना बीमा और ₹10,000 तक ओवरड्राफ्ट।",
+        "te": "అందరికీ జీరో-బ్యాలెన్స్ బ్యాంకు ఖాతా, ఉచిత రూపే డెబిట్ కార్డు, ₹2 లక్షల ప్రమాద బీమా, ₹10,000 వరకు ఓవర్‌డ్రాఫ్ట్."
+      },
+      "benefit": {
+        "en": "No minimum balance; ₹2 lakh accident cover with RuPay card; direct benefit transfers (DBT) of all schemes land in this account.",
+        "hi": "न्यूनतम बैलेंस नहीं; RuPay कार्ड पर ₹2 लाख दुर्घटना बीमा; सभी योजनाओं का पैसा (DBT) इसी खाते में आता है।",
+        "te": "కనీస బ్యాలెన్స్ అవసరం లేదు; రూపే కార్డుతో ₹2 లక్షల ప్రమాద బీమా; అన్ని పథకాల డబ్బు (DBT) ఈ ఖాతాలోనే పడుతుంది."
+      },
+      "not_eligible_note": {
+        "en": "Any Indian resident aged 10+ without a bank account can open one.",
+        "hi": "10 साल से ऊपर का कोई भी भारतीय जिसके पास बैंक खाता नहीं है, खोल सकता है।",
+        "te": "బ్యాంకు ఖాతా లేని 10 ఏళ్లు పైబడిన ఏ భారతీయుడైనా తెరవవచ్చు."
+      },
+      "documents": [
+        {"en": "Aadhaar card (or any officially valid ID)", "hi": "आधार कार्ड (या कोई मान्य पहचान पत्र)", "te": "ఆధార్ కార్డు (లేదా చెల్లుబాటు అయ్యే గుర్తింపు పత్రం)"},
+        {"en": "Passport-size photo", "hi": "पासपोर्ट साइज़ फोटो", "te": "పాస్‌పోర్ట్ సైజ్ ఫోటో"},
+        {"en": "Mobile number", "hi": "मोबाइल नंबर", "te": "మొబైల్ నంబరు"}
+      ],
+      "how_to_apply": {
+        "en": "Visit any bank branch or Bank Mitra (banking correspondent) with Aadhaar — the account opens the same day, free of cost.",
+        "hi": "आधार लेकर किसी भी बैंक शाखा या बैंक मित्र के पास जाएँ — खाता उसी दिन मुफ़्त खुलता है।",
+        "te": "ఆధార్‌తో ఏదైనా బ్యాంకు శాఖకు లేదా బ్యాంకు మిత్ర వద్దకు వెళ్లండి — ఖాతా అదే రోజు ఉచితంగా తెరుచుకుంటుంది."
+      },
+      "keywords": ["jan dhan", "bank", "account", "khata", "rupay", "dbt", "बैंक", "खाता", "जन धन", "పైసా", "బ్యాంకు", "ఖాతా", "khaata", "banku", "khata kholna", "zero balance"]
+    },
+    {
+      "id": "pm-sym",
+      "ministry": "Ministry of Labour & Employment",
+      "official_url": "https://maandhan.in",
+      "helpline": "14434",
+      "name": {
+        "en": "PM Shram Yogi Maan-dhan (Pension)",
+        "hi": "पीएम श्रम योगी मान-धन (पेंशन)",
+        "te": "పీఎం శ్రమ యోగి మాన్-ధన్ (పెన్షన్)"
+      },
+      "summary": {
+        "en": "Guaranteed pension of ₹3,000 per month after age 60 for unorganised workers (age 18-40, monthly income up to ₹15,000). You pay ₹55-200 monthly; the government matches it.",
+        "hi": "असंगठित मज़दूरों (उम्र 18-40, मासिक आय ₹15,000 तक) को 60 की उम्र के बाद ₹3,000 मासिक पेंशन की गारंटी। आप ₹55-200 जमा करें; सरकार उतना ही जोड़ती है।",
+        "te": "అసంఘటిత కార్మికులకు (వయసు 18-40, నెల ఆదాయం ₹15,000 వరకు) 60 ఏళ్ల తర్వాత నెలకు ₹3,000 పెన్షన్ హామీ. మీరు ₹55-200 కడితే, ప్రభుత్వం అంతే మొత్తం జమ చేస్తుంది."
+      },
+      "benefit": {
+        "en": "₹3,000/month assured pension after 60; government contributes an equal amount every month you contribute.",
+        "hi": "60 के बाद ₹3,000 मासिक पक्की पेंशन; आपकी हर किस्त के बराबर सरकार भी जमा करती है।",
+        "te": "60 తర్వాత నెలకు ₹3,000 ఖచ్చితమైన పెన్షన్; మీరు కట్టిన ప్రతి నెలా ప్రభుత్వం సమాన మొత్తం జమ చేస్తుంది."
+      },
+      "not_eligible_note": {
+        "en": "Not for income-tax payers or members of EPFO/ESIC/NPS. Age must be 18-40 at joining.",
+        "hi": "इनकम टैक्स देने वाले या EPFO/ESIC/NPS सदस्य पात्र नहीं। जुड़ते समय उम्र 18-40 होनी चाहिए।",
+        "te": "ఆదాయపు పన్ను చెల్లించేవారు, EPFO/ESIC/NPS సభ్యులు అర్హులు కాదు. చేరేటప్పుడు వయసు 18-40 ఉండాలి."
+      },
+      "documents": [
+        {"en": "Aadhaar card", "hi": "आधार कार्ड", "te": "ఆధార్ కార్డు"},
+        {"en": "Savings / Jan Dhan account passbook", "hi": "बचत / जन धन खाता पासबुक", "te": "సేవింగ్స్ / జన్ ధన్ ఖాతా పాస్‌బుక్"},
+        {"en": "Mobile number", "hi": "मोबाइल नंबर", "te": "మొబైల్ నంబరు"}
+      ],
+      "how_to_apply": {
+        "en": "Enrol at any CSC with Aadhaar and bank passbook, or self-enrol at maandhan.in. First contribution is paid in cash at the CSC.",
+        "hi": "आधार और पासबुक लेकर किसी भी CSC पर पंजीकरण करें, या maandhan.in पर खुद करें। पहली किस्त CSC पर नकद दी जाती है।",
+        "te": "ఆధార్, పాస్‌బుక్‌తో ఏదైనా CSC వద్ద నమోదు చేసుకోండి, లేదా maandhan.in లో సొంతంగా చేయండి. మొదటి వాయిదా CSC వద్ద నగదుగా కట్టాలి."
+      },
+      "keywords": ["pension", "shram", "yogi", "maandhan", "budhapa", "old age", "60 saal", "majdoor", "worker", "gig", "driver", "delivery", "पेंशन", "श्रम योगी", "बुढ़ापा", "मज़दूर", "పెన్షన్", "వృద్ధాప్యం", "కార్మికుడు", "డ్రైవర్", "pinchan", "pension scheme", "karmika"]
+    },
+    {
+      "id": "pmmvy",
+      "ministry": "Ministry of Women & Child Development",
+      "official_url": "https://pmmvy.wcd.gov.in",
+      "helpline": "Anganwadi / ASHA worker",
+      "name": {
+        "en": "PM Matru Vandana Yojana (Maternity Benefit)",
+        "hi": "पीएम मातृ वंदना योजना (मातृत्व लाभ)",
+        "te": "పీఎం మాతృ వందన యోజన (ప్రసూతి సాయం)"
+      },
+      "summary": {
+        "en": "Cash benefit of ₹5,000 for the first living child (₹6,000 if the second child is a girl), paid to the mother's bank account during pregnancy and after birth.",
+        "hi": "पहले जीवित बच्चे के लिए ₹5,000 (दूसरी संतान बेटी हो तो ₹6,000) की नकद मदद, गर्भावस्था और जन्म के बाद माँ के बैंक खाते में।",
+        "te": "మొదటి బిడ్డకు ₹5,000 (రెండో బిడ్డ ఆడపిల్ల అయితే ₹6,000) నగదు సాయం, గర్భం సమయంలో, ప్రసవం తర్వాత తల్లి బ్యాంకు ఖాతాలో జమ."
+      },
+      "benefit": {
+        "en": "₹5,000 in instalments linked to ANC check-up and child's first vaccinations; plus ~₹1,000 more via JSY for institutional delivery.",
+        "hi": "जाँच (ANC) और बच्चे के पहले टीकों से जुड़ी किस्तों में ₹5,000; अस्पताल में प्रसव पर JSY से लगभग ₹1,000 और।",
+        "te": "ANC పరీక్షలు, బిడ్డ తొలి టీకాలతో ముడిపడిన విడతల్లో ₹5,000; ఆసుపత్రి ప్రసవానికి JSY ద్వారా మరో ~₹1,000."
+      },
+      "not_eligible_note": {
+        "en": "Not for mothers in regular government employment or those receiving similar benefits under other laws.",
+        "hi": "नियमित सरकारी नौकरी वाली या अन्य कानूनों से समान लाभ पाने वाली माताएँ पात्र नहीं।",
+        "te": "ప్రభుత్వ ఉద్యోగంలో ఉన్న లేదా ఇతర చట్టాల ద్వారా ఇదే తరహా సాయం పొందుతున్న తల్లులు అర్హులు కాదు."
+      },
+      "documents": [
+        {"en": "Aadhaar of mother (and husband, if available)", "hi": "माँ का आधार (और पति का, अगर हो)", "te": "తల్లి ఆధార్ (భర్తది ఉంటే అది కూడా)"},
+        {"en": "Mother-Child Protection (MCP) card", "hi": "मातृ-शिशु सुरक्षा (MCP) कार्ड", "te": "తల్లీ-బిడ్డ రక్షణ (MCP) కార్డు"},
+        {"en": "Bank passbook (Aadhaar-linked)", "hi": "बैंक पासबुक (आधार से जुड़ी)", "te": "బ్యాంకు పాస్‌బుక్ (ఆధార్ లింక్)"}
+      ],
+      "how_to_apply": {
+        "en": "Register at your Anganwadi centre or with the ASHA worker soon after pregnancy is confirmed; they file the application for you.",
+        "hi": "गर्भ की पुष्टि होते ही आँगनवाड़ी केंद्र या आशा कार्यकर्ता के पास पंजीकरण कराएँ; आवेदन वही भरते हैं।",
+        "te": "గర్భం నిర్ధారణ అయిన వెంటనే అంగన్‌వాడీ కేంద్రంలో లేదా ఆశా వర్కర్ వద్ద నమోదు చేసుకోండి; దరఖాస్తు వారే వేస్తారు."
+      },
+      "keywords": ["matru", "vandana", "pregnant", "garbhvati", "maternity", "delivery", "bacha", "baby", "maa", "गर्भवती", "मातृ वंदना", "प्रसव", "बच्चा", "माँ", "గర్భిణి", "ప్రసవం", "బిడ్డ", "తల్లి", "garbhini", "prasavam", "bidda", "talli", "anganwadi"]
+    },
+    {
+      "id": "svanidhi",
+      "ministry": "Ministry of Housing & Urban Affairs",
+      "official_url": "https://pmsvanidhi.mohua.gov.in",
+      "helpline": "1800-11-1979",
+      "name": {
+        "en": "PM SVANidhi (Street Vendor Loan)",
+        "hi": "पीएम स्वनिधि (रेहड़ी-पटरी ऋण)",
+        "te": "పీఎం స్వనిధి (వీధి వ్యాపారుల రుణం)"
+      },
+      "summary": {
+        "en": "Collateral-free working capital loan for street vendors: ₹10,000 first, then ₹20,000 and ₹50,000 on timely repayment, with interest subsidy and digital-payment cashback.",
+        "hi": "रेहड़ी-पटरी वालों को बिना गारंटी कर्ज़: पहले ₹10,000, समय पर चुकाने पर ₹20,000 और ₹50,000; ब्याज सब्सिडी और डिजिटल भुगतान पर कैशबैक।",
+        "te": "వీధి వ్యాపారులకు పూచీకత్తు లేని రుణం: మొదట ₹10,000, సకాలంలో చెల్లిస్తే ₹20,000, ₹50,000; వడ్డీ సబ్సిడీ, డిజిటల్ చెల్లింపులపై క్యాష్‌బ్యాక్."
+      },
+      "benefit": {
+        "en": "Loans of ₹10,000 → ₹20,000 → ₹50,000; 7% interest subsidy; up to ₹1,200/year cashback for digital transactions.",
+        "hi": "₹10,000 → ₹20,000 → ₹50,000 के कर्ज़; 7% ब्याज सब्सिडी; डिजिटल लेन-देन पर सालाना ₹1,200 तक कैशबैक।",
+        "te": "₹10,000 → ₹20,000 → ₹50,000 రుణాలు; 7% వడ్డీ సబ్సిడీ; డిజిటల్ లావాదేవీలపై ఏడాదికి ₹1,200 వరకు క్యాష్‌బ్యాక్."
+      },
+      "not_eligible_note": {
+        "en": "For vendors vending on or before the scheme's cut-off, with a vending certificate / ID or a letter of recommendation from the urban local body.",
+        "hi": "उन विक्रेताओं के लिए जिनके पास वेंडिंग प्रमाणपत्र / पहचान या नगर निकाय की सिफ़ारिशी चिट्ठी (LoR) है।",
+        "te": "వెండింగ్ సర్టిఫికెట్ / గుర్తింపు లేదా పురపాలక సంస్థ సిఫారసు లేఖ (LoR) ఉన్న వ్యాపారులకు."
+      },
+      "documents": [
+        {"en": "Aadhaar card (mobile-linked)", "hi": "आधार कार्ड (मोबाइल से जुड़ा)", "te": "ఆధార్ కార్డు (మొబైల్ లింక్)"},
+        {"en": "Vending certificate / ID card or LoR from municipality", "hi": "वेंडिंग प्रमाणपत्र / पहचान पत्र या नगरपालिका की LoR", "te": "వెండింగ్ సర్టిఫికెట్ / ఐడీ లేదా మున్సిపాలిటీ LoR"},
+        {"en": "Bank account details", "hi": "बैंक खाते का विवरण", "te": "బ్యాంకు ఖాతా వివరాలు"}
+      ],
+      "how_to_apply": {
+        "en": "Apply at pmsvanidhi.mohua.gov.in, any CSC, or directly at a bank / municipality camp.",
+        "hi": "pmsvanidhi.mohua.gov.in, किसी CSC, या बैंक / नगरपालिका शिविर में आवेदन करें।",
+        "te": "pmsvanidhi.mohua.gov.in లో, ఏదైనా CSC లో, లేదా బ్యాంకు / మున్సిపాలిటీ క్యాంపులో దరఖాస్తు చేయండి."
+      },
+      "keywords": ["svanidhi", "vendor", "thela", "rehdi", "loan", "karz", "udhaar", "dukaan", "street", "रेहड़ी", "ठेला", "कर्ज़", "लोन", "दुकान", "స్వనిధి", "రుణం", "అప్పు", "బండి", "దుకాణం", "appu", "runam", "bandi", "dukanam", "tho pudi"]
+    }
+  ]
+}
